@@ -1,5 +1,5 @@
 {
-  "serialNumber": "SMChYyMDI2MTIwNC0xNzAwNTMuMjMyMDAwEgQgACgB#0kO9Li7PbAE=",
+  "serialNumber": "SMChYyMDI2MTIwNS0wMzAwMjYuODE1MDAwEgQgACgB#JppdPPzI+Kk=",
   "study": [
     {
       "name": "AndroidTipsNotifications",
@@ -22751,7 +22751,8 @@
           "BETA"
         ],
         "platform": [
-          "PLATFORM_ANDROID"
+          "PLATFORM_ANDROID",
+          null
         ],
         "endDate": "1801008000"
       },
@@ -65381,7 +65382,7 @@
         "platform": [
           "PLATFORM_MAC"
         ],
-        "endDate": "1796774340"
+        "endDate": "1801526340"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -65431,7 +65432,60 @@
         "platform": [
           "PLATFORM_MAC"
         ],
-        "endDate": "1796774340"
+        "endDate": "1801526340"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "AppShimNotificationAttribution",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261109",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "AppShimNotificationAttribution"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261109",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "AppShimNotificationAttribution"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98
+        },
+        {
+          "name": "ForcedOn_AppShimNotificationAttribution",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "AppShimNotificationAttribution"
+          }
+        },
+        {
+          "name": "ForcedOff_AppShimNotificationAttribution",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "AppShimNotificationAttribution"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.45",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_MAC"
+        ],
+        "endDate": "1801526340"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -66892,7 +66946,8 @@
           "PLATFORM_MAC",
           "PLATFORM_LINUX",
           "PLATFORM_CHROMEOS",
-          "PLATFORM_ANDROID"
+          "PLATFORM_ANDROID",
+          null
         ]
       }
     },
@@ -188179,7 +188234,8 @@
           "STABLE"
         ],
         "platform": [
-          "PLATFORM_ANDROID"
+          "PLATFORM_ANDROID",
+          null
         ],
         "endDate": "1817164740"
       }
@@ -216630,6 +216686,68 @@
       "filter": {
         "minVersion": "150.*",
         "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "excludeCountry": [
+          "us"
+        ],
+        "endDate": "1800057540"
+      }
+    },
+    {
+      "name": "GlicExperimentalTriggering",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20260710_NonUS",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicExperimentalTriggering"
+            ]
+          }
+        },
+        {
+          "name": "Control_20260710_NonUS",
+          "probabilityWeight": 50
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicExperimentalTriggering"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicExperimentalTriggering",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicExperimentalTriggering"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicExperimentalTriggering",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicExperimentalTriggering"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "150.*",
+        "channel": [
           "CANARY",
           "DEV"
         ],
@@ -216693,6 +216811,72 @@
         ],
         "country": [
           "us"
+        ],
+        "endDate": "1800057540"
+      }
+    },
+    {
+      "name": "GlicExperimentalTriggering",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20260710_USOtherLocales",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicExperimentalTriggering"
+            ]
+          }
+        },
+        {
+          "name": "Control_20260710_USOtherLocales",
+          "probabilityWeight": 50
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicExperimentalTriggering"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicExperimentalTriggering",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicExperimentalTriggering"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicExperimentalTriggering",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicExperimentalTriggering"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "150.*",
+        "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "country": [
+          "us"
+        ],
+        "excludeLocale": [
+          "en-US",
+          "en-GB"
         ],
         "endDate": "1800057540"
       }
@@ -267749,7 +267933,8 @@
           "PLATFORM_CHROMEOS",
           "PLATFORM_LINUX",
           "PLATFORM_MAC",
-          "PLATFORM_ANDROID"
+          "PLATFORM_ANDROID",
+          null
         ],
         "endDate": "1798761540"
       }
@@ -278042,6 +278227,68 @@
       "randomizationSeed": 1793953625
     },
     {
+      "name": "MacWorkgroupInterval",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "MacWorkgroupInterval"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "MacWorkgroupInterval"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "MacWorkgroupInterval"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_MacWorkgroupInterval",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "MacWorkgroupInterval"
+          }
+        },
+        {
+          "name": "ForcedOff_MacWorkgroupInterval",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "MacWorkgroupInterval"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8190.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_MAC"
+        ],
+        "endDate": "1801526340"
+      }
+    },
+    {
       "name": "MachIPCVouchersKillSwitch",
       "consistency": "PERMANENT",
       "experiment": [
@@ -281757,6 +282004,82 @@
         "endDate": "1801267140"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "MemoryPurgeInBackground",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "PurgeAfter1Minute_20261117",
+          "probabilityWeight": 50,
+          "param": [
+            {
+              "name": "memory_purge_background_max_delay",
+              "value": "70s"
+            },
+            {
+              "name": "memory_purge_background_min_delay",
+              "value": "50s"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "MemoryPurgeInBackground"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261117",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "MemoryPurgeInBackground"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "MemoryPurgeInBackground"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_MemoryPurgeInBackground",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "MemoryPurgeInBackground"
+          }
+        },
+        {
+          "name": "ForcedOff_MemoryPurgeInBackground",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "MemoryPurgeInBackground"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "158.0.8105.0",
+        "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null,
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC",
+          "PLATFORM_WINDOWS"
+        ],
+        "endDate": "1802131140"
+      }
     },
     {
       "name": "MemoryPurgeInBackground",
@@ -294607,6 +294930,72 @@
         ],
         "platform": [
           "PLATFORM_ANDROID"
+        ],
+        "endDate": "1896220740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "NonStableGWS",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Default_AndroidDesktopBeta",
+          "probabilityWeight": 100,
+          "googleWebExperimentId": "101007132"
+        }
+      ],
+      "filter": {
+        "minVersion": "108.*",
+        "channel": [
+          "BETA"
+        ],
+        "platform": [
+          null
+        ],
+        "endDate": "1896220740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "NonStableGWS",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Default_AndroidDesktopCanary",
+          "probabilityWeight": 100,
+          "googleWebExperimentId": "101007134"
+        }
+      ],
+      "filter": {
+        "minVersion": "108.*",
+        "channel": [
+          "CANARY"
+        ],
+        "platform": [
+          null
+        ],
+        "endDate": "1896220740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "NonStableGWS",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Default_AndroidDesktopDev",
+          "probabilityWeight": 100,
+          "googleWebExperimentId": "101007133"
+        }
+      ],
+      "filter": {
+        "minVersion": "108.*",
+        "channel": [
+          "DEV"
+        ],
+        "platform": [
+          null
         ],
         "endDate": "1896220740"
       },
@@ -356318,6 +356707,28 @@
       "consistency": "SESSION",
       "experiment": [
         {
+          "name": "Default_AndroidDesktop",
+          "probabilityWeight": 100,
+          "googleWebExperimentId": "101007135"
+        }
+      ],
+      "filter": {
+        "minVersion": "108.*",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          null
+        ],
+        "endDate": "1896220740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "RetroactivePreperiod",
+      "consistency": "SESSION",
+      "experiment": [
+        {
           "name": "Default_ChromeOS",
           "probabilityWeight": 100,
           "googleWebExperimentId": "3362824"
@@ -374715,7 +375126,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20260928",
+          "name": "Enabled_20261204",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -374724,7 +375135,7 @@
           }
         },
         {
-          "name": "Control_20260928",
+          "name": "Control_20261204",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -374754,9 +375165,9 @@
         ],
         "platform": [
           "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
+          "PLATFORM_CHROMEOS",
           "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
+          "PLATFORM_MAC"
         ],
         "endDate": "1799711940"
       }
@@ -374766,7 +375177,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20260928",
+          "name": "Enabled_20261204",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -374775,7 +375186,7 @@
           }
         },
         {
-          "name": "Control_20260928",
+          "name": "Control_20261204",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -374806,9 +375217,9 @@
         ],
         "platform": [
           "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
+          "PLATFORM_CHROMEOS",
           "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
+          "PLATFORM_MAC"
         ],
         "endDate": "1799711940"
       }
@@ -374818,8 +375229,8 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20260928",
-          "probabilityWeight": 1,
+          "name": "Enabled_20261204",
+          "probabilityWeight": 10,
           "featureAssociation": {
             "enableFeature": [
               "ShareEventArgsOnDispatch"
@@ -374827,8 +375238,8 @@
           }
         },
         {
-          "name": "Control_20260928",
-          "probabilityWeight": 1,
+          "name": "Control_20261204",
+          "probabilityWeight": 10,
           "featureAssociation": {
             "disableFeature": [
               "ShareEventArgsOnDispatch"
@@ -374837,7 +375248,7 @@
         },
         {
           "name": "Default",
-          "probabilityWeight": 98
+          "probabilityWeight": 80
         },
         {
           "name": "ForcedOn_ShareEventArgsOnDispatch",
@@ -374861,9 +375272,9 @@
         ],
         "platform": [
           "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
+          "PLATFORM_CHROMEOS",
           "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
+          "PLATFORM_MAC"
         ],
         "endDate": "1799711940"
       }
@@ -390348,6 +390759,95 @@
       "filter": {
         "minVersion": "159.0.8130.0",
         "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC",
+          "PLATFORM_WINDOWS"
+        ],
+        "endDate": "1801612740"
+      }
+    },
+    {
+      "name": "SubframeNotVisibleIfParentNotVisible",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 33,
+          "featureAssociation": {
+            "enableFeature": [
+              "PMProcessPriorityPolicy",
+              "SubframeNotVisibleIfParentNotVisible"
+            ]
+          }
+        },
+        {
+          "name": "Enabled_OutOfViewNotVisible",
+          "probabilityWeight": 33,
+          "param": [
+            {
+              "name": "rendered_out_of_view_is_not_visible",
+              "value": "true"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PMProcessPriorityPolicy",
+              "SubframeNotVisibleIfParentNotVisible"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 33,
+          "featureAssociation": {
+            "enableFeature": [
+              "PMProcessPriorityPolicy"
+            ],
+            "disableFeature": [
+              "SubframeNotVisibleIfParentNotVisible"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 1
+        },
+        {
+          "name": "ForcedOn_PMProcessPriorityPolicy",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PMProcessPriorityPolicy"
+          }
+        },
+        {
+          "name": "ForcedOff_PMProcessPriorityPolicy",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PMProcessPriorityPolicy"
+          }
+        },
+        {
+          "name": "ForcedOn_SubframeNotVisibleIfParentNotVisible",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "SubframeNotVisibleIfParentNotVisible"
+          }
+        },
+        {
+          "name": "ForcedOff_SubframeNotVisibleIfParentNotVisible",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "SubframeNotVisibleIfParentNotVisible"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8130.0",
+        "channel": [
           "CANARY",
           "DEV"
         ],
@@ -390357,7 +390857,7 @@
           "PLATFORM_MAC",
           "PLATFORM_WINDOWS"
         ],
-        "endDate": "1800921540"
+        "endDate": "1801612740"
       }
     },
     {
@@ -533644,5 +534144,5 @@
       "activationType": "ACTIVATE_ON_STARTUP"
     }
   ],
-  "version": "20261204-170053.232000-production"
+  "version": "20261205-030026.815000-production"
 }
