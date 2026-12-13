@@ -1,5 +1,5 @@
 {
-  "serialNumber": "SMChYyMDI2MTIxMi0wMzAwMzAuMDk0MDAwEgQgACgB#6V6py44J3kQ=",
+  "serialNumber": "SMChYyMDI2MTIxMy0wMzAwMzIuMzc4MDAwEgQgACgB#G3Xhi1JYpn4=",
   "study": [
     {
       "name": "DefaultBrowserPromoOverflowMenu",
@@ -32995,6 +32995,156 @@
           "PLATFORM_LINUX"
         ],
         "endDate": "1799711940"
+      }
+    },
+    {
+      "name": "NtpBundledCodeCacheAndKeepAliveStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "KeepAliveOnly_20261126",
+          "probabilityWeight": 17,
+          "featureAssociation": {
+            "enableFeature": [
+              "KeepNtpRendererAlive"
+            ],
+            "disableFeature": [
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "KeepAliveAndCodeCache_20261126",
+          "probabilityWeight": 17,
+          "featureAssociation": {
+            "enableFeature": [
+              "KeepNtpRendererAlive",
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261126",
+          "probabilityWeight": 17,
+          "featureAssociation": {
+            "disableFeature": [
+              "KeepNtpRendererAlive",
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "Default_20261126",
+          "probabilityWeight": 1
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8184.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX"
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "NtpBundledCodeCacheAndKeepAliveStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "KeepAliveOnly_20261126",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "KeepNtpRendererAlive"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261126",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "KeepNtpRendererAlive"
+            ]
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8175.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "NtpBundledCodeCacheAndKeepAliveStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "KeepAliveOnly_20261211",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "KeepNtpRendererAlive"
+            ],
+            "disableFeature": [
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "KeepAliveAndCodeCache_20261211",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "KeepNtpRendererAlive",
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261211",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "KeepNtpRendererAlive",
+              "WebUIBundledCodeCache",
+              "WebUIBundledCodeCacheForNewTabPage"
+            ]
+          }
+        },
+        {
+          "name": "Default_20261211",
+          "probabilityWeight": 87
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8184.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_LINUX"
+        ],
+        "endDate": "1802735940"
       }
     },
     {
@@ -302155,101 +302305,6 @@
       }
     },
     {
-      "name": "NtpBundledCodeCacheAndKeepAliveStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "KeepAliveOnly_20261126",
-          "probabilityWeight": 17,
-          "featureAssociation": {
-            "enableFeature": [
-              "KeepNtpRendererAlive"
-            ],
-            "disableFeature": [
-              "WebUIBundledCodeCache",
-              "WebUIBundledCodeCacheForNewTabPage"
-            ]
-          }
-        },
-        {
-          "name": "KeepAliveAndCodeCache_20261126",
-          "probabilityWeight": 17,
-          "featureAssociation": {
-            "enableFeature": [
-              "KeepNtpRendererAlive",
-              "WebUIBundledCodeCache",
-              "WebUIBundledCodeCacheForNewTabPage"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261126",
-          "probabilityWeight": 17,
-          "featureAssociation": {
-            "disableFeature": [
-              "KeepNtpRendererAlive",
-              "WebUIBundledCodeCache",
-              "WebUIBundledCodeCacheForNewTabPage"
-            ]
-          }
-        },
-        {
-          "name": "Default_20261126",
-          "probabilityWeight": 1
-        }
-      ],
-      "filter": {
-        "minVersion": "160.0.8184.0",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX"
-        ],
-        "endDate": "1801007940"
-      }
-    },
-    {
-      "name": "NtpBundledCodeCacheAndKeepAliveStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "KeepAliveOnly_20261126",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "KeepNtpRendererAlive"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261126",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "KeepNtpRendererAlive"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "160.0.8175.0",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1801007940"
-      }
-    },
-    {
       "name": "NtpDisableBrowserInitiatedLinks",
       "consistency": "PERMANENT",
       "experiment": [
@@ -541077,5 +541132,5 @@
       "activationType": "ACTIVATE_ON_STARTUP"
     }
   ],
-  "version": "20261212-030030.094000-production"
+  "version": "20261213-030032.378000-production"
 }
