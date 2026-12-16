@@ -1,5 +1,5 @@
 {
-  "serialNumber": "SMChYyMDI2MTIxNC0xNzAwNDkuMzUyMDAwEgQgACgB#YsKm5CbVkI8=",
+  "serialNumber": "SMChYyMDI2MTIxNS0wOTAwMzYuNDUxMDAwEgQgACgB#W5JQBDws0Oc=",
   "study": [
     {
       "name": "DefaultBrowserPromoOverflowMenu",
@@ -2128,6 +2128,501 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
+          "name": "gpu_and_renderer_enabled_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"renderer\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "all-processes"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_and_renderer_zap_64_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}},\"renderer\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "all-processes"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_enabled_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_zap_64_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_no_oop_r_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "browser_zap_64_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "mo_holdback_disabled_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "default_browser_enabled_cros_pre8182_20261126",
+          "probabilityWeight": 10,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 20
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8149.0",
+        "maxVersion": "160.0.8181.*",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802649540"
+      }
+    },
+    {
+      "name": "PartitionAllocMiracleObject",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "gpu_and_renderer_enabled_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"renderer\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "all-processes"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_and_renderer_zap_64_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}},\"renderer\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "all-processes"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_enabled_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_zap_64_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "gpu_no_oop_r_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}},\"gpu-process\":{\"*\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-and-gpu"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "browser_zap_64_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true,\"zap-max\":64}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "mo_holdback_disabled_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "default_browser_enabled_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "browser_no_ui_compositor_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "browser_no_ui_compositor_and_evdev_cros_20261126",
+          "probabilityWeight": 8,
+          "param": [
+            {
+              "name": "PartitionAllocSchedulerLoopQuarantineConfig",
+              "value": "{\"*\":{\"amsc\":{\"branch-capacity-in-bytes\":524288,\"enable-quarantine\":true,\"enable-zapping\":true,\"leak-on-destruction\":true}},\"browser\":{\"main\":{\"branch-capacity-in-bytes\":2147483647,\"enable-quarantine\":true,\"enable-task-controlled-purge\":true,\"enable-zapping\":true,\"leak-on-destruction\":false,\"pause-in-between-tasks\":true}}}"
+            },
+            {
+              "name": "enabled-processes",
+              "value": "browser-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ExcludeEvdevDispatchFromSafetyChecks",
+              "ExcludeUiCompositorCommitAndDrawFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantine",
+              "PartitionAllocWithAdvancedChecks"
+            ],
+            "disableFeature": [
+              "ExcludeOopRasterizationFromSafetyChecks",
+              "PartitionAllocSchedulerLoopQuarantineTaskObserverForBrowserUIThread"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 20
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8182.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802649540"
+      }
+    },
+    {
+      "name": "PartitionAllocMiracleObject",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
           "name": "gpu_and_renderer_enabled_20261112",
           "probabilityWeight": 10,
           "param": [
@@ -2762,8 +3257,7 @@
         "platform": [
           "PLATFORM_ANDROID",
           null,
-          "PLATFORM_ANDROID_WEBVIEW",
-          "PLATFORM_CHROMEOS"
+          "PLATFORM_ANDROID_WEBVIEW"
         ],
         "endDate": "1802649540"
       }
@@ -4679,7 +5173,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261208",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101004637",
           "featureAssociation": {
@@ -4689,7 +5183,7 @@
           }
         },
         {
-          "name": "Disabled_20261208",
+          "name": "Disabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101005659",
           "featureAssociation": {
@@ -4752,7 +5246,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261208",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101004637",
           "featureAssociation": {
@@ -4762,7 +5256,7 @@
           }
         },
         {
-          "name": "Disabled_20261208",
+          "name": "Disabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101005659",
           "featureAssociation": {
@@ -4826,7 +5320,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261208",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101004637",
           "featureAssociation": {
@@ -4836,7 +5330,7 @@
           }
         },
         {
-          "name": "Disabled_20261208",
+          "name": "Disabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101005659",
           "featureAssociation": {
@@ -4894,7 +5388,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261208",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101004637",
           "featureAssociation": {
@@ -4904,7 +5398,7 @@
           }
         },
         {
-          "name": "Disabled_20261208",
+          "name": "Disabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "101005659",
           "featureAssociation": {
@@ -5161,6 +5655,222 @@
           null
         ],
         "endDate": "1800057540"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "AIFuseboxIOSPlusButtonDesignIteration",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_FakeboxContextualMenu_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006310",
+          "featureAssociation": {
+            "enableFeature": [
+              "PlusButtonMenuInFakebox"
+            ],
+            "disableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "ComposeboxPlusButtonLargeCarousel",
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates",
+              "PlusButtonMenuVerticalListView"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Enabled_RefreshedContextualMenu_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006311",
+          "featureAssociation": {
+            "enableFeature": [
+              "PlusButtonMenuInFakebox",
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates"
+            ],
+            "disableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "ComposeboxPlusButtonLargeCarousel",
+              "PlusButtonMenuVerticalListView"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Enabled_BottomSheetCarousel_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006312",
+          "featureAssociation": {
+            "enableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "PlusButtonMenuInFakebox",
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates"
+            ],
+            "disableFeature": [
+              "ComposeboxPlusButtonLargeCarousel",
+              "PlusButtonMenuVerticalListView"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Enabled_BottomSheetVerticalList_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006313",
+          "featureAssociation": {
+            "enableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "PlusButtonMenuInFakebox",
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates",
+              "PlusButtonMenuVerticalListView"
+            ],
+            "disableFeature": [
+              "ComposeboxPlusButtonLargeCarousel"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Enabled_BottomSheetLargeCarousel_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006314",
+          "featureAssociation": {
+            "enableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "ComposeboxPlusButtonLargeCarousel",
+              "PlusButtonMenuInFakebox"
+            ],
+            "disableFeature": [
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates",
+              "PlusButtonMenuVerticalListView"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Control_p_v1",
+          "probabilityWeight": 15,
+          "googleWebExperimentId": "101006309",
+          "featureAssociation": {
+            "disableFeature": [
+              "ComposeboxPlusButtonBottomSheet",
+              "ComposeboxPlusButtonLargeCarousel",
+              "PlusButtonMenuInFakebox",
+              "PlusButtonMenuMoreOptionsSubmenu",
+              "PlusButtonMenuStringUpdates",
+              "PlusButtonMenuVerticalListView"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 10
+        },
+        {
+          "name": "ForcedOn_ComposeboxPlusButtonBottomSheet",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "ComposeboxPlusButtonBottomSheet"
+          }
+        },
+        {
+          "name": "ForcedOff_ComposeboxPlusButtonBottomSheet",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "ComposeboxPlusButtonBottomSheet"
+          }
+        },
+        {
+          "name": "ForcedOn_ComposeboxPlusButtonLargeCarousel",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "ComposeboxPlusButtonLargeCarousel"
+          }
+        },
+        {
+          "name": "ForcedOff_ComposeboxPlusButtonLargeCarousel",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "ComposeboxPlusButtonLargeCarousel"
+          }
+        },
+        {
+          "name": "ForcedOn_PlusButtonMenuInFakebox",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PlusButtonMenuInFakebox"
+          }
+        },
+        {
+          "name": "ForcedOff_PlusButtonMenuInFakebox",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PlusButtonMenuInFakebox"
+          }
+        },
+        {
+          "name": "ForcedOn_PlusButtonMenuMoreOptionsSubmenu",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PlusButtonMenuMoreOptionsSubmenu"
+          }
+        },
+        {
+          "name": "ForcedOff_PlusButtonMenuMoreOptionsSubmenu",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PlusButtonMenuMoreOptionsSubmenu"
+          }
+        },
+        {
+          "name": "ForcedOn_PlusButtonMenuStringUpdates",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PlusButtonMenuStringUpdates"
+          }
+        },
+        {
+          "name": "ForcedOff_PlusButtonMenuStringUpdates",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PlusButtonMenuStringUpdates"
+          }
+        },
+        {
+          "name": "ForcedOn_PlusButtonMenuVerticalListView",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PlusButtonMenuVerticalListView"
+          }
+        },
+        {
+          "name": "ForcedOff_PlusButtonMenuVerticalListView",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PlusButtonMenuVerticalListView"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "158.0.8127.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_IOS"
+        ],
+        "formFactor": [
+          "PHONE"
+        ],
+        "endDate": "1801785540"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -7833,6 +8543,107 @@
       "activationType": "ACTIVATE_ON_STARTUP"
     },
     {
+      "name": "GlicVoice_Allowlisted",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_Allowlisted",
+          "probabilityWeight": 100,
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicVoice"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicVoice",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicVoice"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicVoice",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicVoice"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "155.0.8059.33",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA",
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID"
+        ],
+        "endDate": "1799884740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicVoice",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "EnabledTriggered_20261211",
+          "probabilityWeight": 50,
+          "googleWebTriggerExperimentId": "101005296",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicVoice"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "EnabledUntriggered_20261211",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicVoice"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicVoice",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicVoice"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicVoice",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicVoice"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8073.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID"
+        ],
+        "formFactor": [
+          "PHONE",
+          null,
+          "TABLET"
+        ],
+        "endDate": "1799884740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
       "name": "AndroidReaderModeFastFollows",
       "consistency": "PERMANENT",
       "experiment": [
@@ -9504,6 +10315,272 @@
         "endDate": "1801439940"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_NoOptimizationGuide_20261210",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "LazyKeyedServiceInstantiationOptimizationGuide",
+              "value": "false"
+            },
+            {
+              "name": "LazyKeyedServiceInstantiationSafetyHub",
+              "value": "false"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261210",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8067.0",
+        "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802735940"
+      },
+      "randomizationSeed": 384472954
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261202",
+          "probabilityWeight": 17,
+          "param": [
+            {
+              "name": "LazyKeyedServiceInstantiationSafetyHub",
+              "value": "false"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Enabled_NoOptimizationGuide_20261202",
+          "probabilityWeight": 17,
+          "param": [
+            {
+              "name": "LazyKeyedServiceInstantiationOptimizationGuide",
+              "value": "false"
+            },
+            {
+              "name": "LazyKeyedServiceInstantiationSafetyHub",
+              "value": "false"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261202",
+          "probabilityWeight": 17,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Default_20261202",
+          "probabilityWeight": 1
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8067.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261112",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261112",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8067.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261211",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261211",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Default_20261211",
+          "probabilityWeight": 88
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8067.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          null
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_10pct_20261211",
+          "probabilityWeight": 10,
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_10pct_20261211",
+          "probabilityWeight": 10,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Default_10pct_20261211",
+          "probabilityWeight": 80
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8195.42",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "LazyKeyedServiceInstantiationStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_10pct_20261117",
+          "probabilityWeight": 10,
+          "featureAssociation": {
+            "enableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Control_10pct_20261117",
+          "probabilityWeight": 10,
+          "featureAssociation": {
+            "disableFeature": [
+              "LazyKeyedServiceInstantiation"
+            ]
+          }
+        },
+        {
+          "name": "Default_10pct_20261117",
+          "probabilityWeight": 70
+        }
+      ],
+      "filter": {
+        "minVersion": "156.0.8067.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_LINUX"
+        ],
+        "endDate": "1802735940"
+      }
     },
     {
       "name": "SendGPUChannelEarlyStudy",
@@ -24440,203 +25517,6 @@
       }
     },
     {
-      "name": "OmniboxSearchPrefetchOnEnterKeyDown",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20260812",
-          "probabilityWeight": 50,
-          "googleWebExperimentId": "101003116",
-          "featureAssociation": {
-            "enableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Control_20260812",
-          "probabilityWeight": 50,
-          "googleWebExperimentId": "101003117",
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Default",
-          "probabilityWeight": 0
-        },
-        {
-          "name": "_Activation",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        },
-        {
-          "name": "ForcedOff_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "152.0.7969.0",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "OmniboxSearchPrefetchOnEnterKeyDown",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          }
-        },
-        {
-          "name": "Control",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          }
-        },
-        {
-          "name": "Default",
-          "probabilityWeight": 0
-        },
-        {
-          "name": "_Activation",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        },
-        {
-          "name": "ForcedOff_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "152.0.7969.0",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "OmniboxSearchPrefetchOnEnterKeyDown",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261030",
-          "probabilityWeight": 40,
-          "googleWebExperimentId": "101006166",
-          "featureAssociation": {
-            "enableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Control_20261030",
-          "probabilityWeight": 40,
-          "googleWebExperimentId": "101006167",
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Default",
-          "probabilityWeight": 0
-        },
-        {
-          "name": "_Activation",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "disableFeature": [
-              "OmniboxSearchPrefetchOnEnterKeyDown"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        },
-        {
-          "name": "ForcedOff_OmniboxSearchPrefetchOnEnterKeyDown",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "OmniboxSearchPrefetchOnEnterKeyDown"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "152.0.7969.0",
-        "channel": [
-          "STABLE"
-        ],
-        "platform": [
-          null
-        ],
-        "endDate": "1799711940"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
       "name": "OmniboxPostFrameAutocompleteStart",
       "consistency": "PERMANENT",
       "experiment": [
@@ -26225,109 +27105,6 @@
           "PLATFORM_ANDROID_WEBVIEW"
         ],
         "endDate": "1799971140"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "GlicVoice_Allowlisted",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_Allowlisted",
-          "probabilityWeight": 100,
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicVoice"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_GlicVoice",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicVoice"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicVoice",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicVoice"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "155.0.8059.33",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA",
-          "STABLE"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID"
-        ],
-        "endDate": "1799884740"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "GlicVoice",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261030",
-          "probabilityWeight": 50,
-          "googleWebTriggerExperimentId": "101005296",
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicVoice"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Control_20261030",
-          "probabilityWeight": 50,
-          "googleWebTriggerExperimentId": "101005295",
-          "featureAssociation": {
-            "disableFeature": [
-              "GlicVoice"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "ForcedOn_GlicVoice",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicVoice"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicVoice",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicVoice"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8073.0",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID"
-        ],
-        "formFactor": [
-          "PHONE",
-          null,
-          "TABLET"
-        ],
-        "endDate": "1799884740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -30976,7 +31753,7 @@
           "PLATFORM_MAC",
           "PLATFORM_LINUX"
         ],
-        "endDate": "1801526340"
+        "endDate": "1802735940"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -30985,7 +31762,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Control_20261124",
+          "name": "Control_20261211",
           "probabilityWeight": 1,
           "featureAssociation": {
             "disableFeature": [
@@ -31034,96 +31811,7 @@
           }
         },
         {
-          "name": "Enabled_157_20261124",
-          "probabilityWeight": 1,
-          "param": [
-            {
-              "name": "WebUIReloadButtonBypassLoaderThrottles",
-              "value": "true"
-            },
-            {
-              "name": "WebUIReloadButtonDeferBrowserViewShow",
-              "value": "false"
-            },
-            {
-              "name": "WebUIReloadButtonKeepVisibleUntilPaint",
-              "value": "true"
-            },
-            {
-              "name": "WebUIReloadButtonRestartUnresponsive",
-              "value": "true"
-            },
-            {
-              "name": "WebUIReloadButtonRestartUnresponsiveRenderersTimeout",
-              "value": "5s"
-            },
-            {
-              "name": "config",
-              "value": "CjsKOUV2ZW50TGF0ZW5jeS5HZXN0dXJlU2Nyb2xsVXBkYXRlLlRvdWNoc2NyZWVuLlRvdGFsTGF0ZW5jeQooCiZQYWdlTG9hZC5JbnRlcmFjdGl2ZVRpbWluZy5JbnB1dERlbGF5Mwo4CjZHcmFwaGljcy5TbW9vdGhuZXNzLlBlcmNlbnREcm9wcGVkRnJhbWVzMy5BbGxTZXF1ZW5jZXM="
-            },
-            {
-              "name": "deadline_in_frames",
-              "value": "12000"
-            },
-            {
-              "name": "high_stream_priority",
-              "value": "true"
-            },
-            {
-              "name": "renderer_commit_delay_ms",
-              "value": "100000"
-            }
-          ],
-          "featureAssociation": {
-            "enableFeature": [
-              "BypassOutdatedSurfaceActivation",
-              "DeferHistoryBackendInit",
-              "DeferLayoutDuringBrowserStartup",
-              "DeferSessionStorageScavengingOnStartup",
-              "DeferSpellcheckInitialization",
-              "InitialWebUI",
-              "InitialWebUISurfaceSync",
-              "InitialWebUIWithoutExtensions",
-              "InitialWebUIWithoutSpellCheckForNtp",
-              "InitialWebUIWithoutTranslateForNtp",
-              "LazyKeyedServiceInstantiation",
-              "PerDependencyDeadlines",
-              "PrioritizeResizeTaskRunnerOnStartup",
-              "SendGPUChannelEarly",
-              "SkipIPCChannelPausingForNonGuests",
-              "WebUIBackForwardButton",
-              "WebUIBundledCodeCache",
-              "WebUIBypassMojoConnections",
-              "WebUIHomeButton",
-              "WebUIInProcessResourceLoadingV2",
-              "WebUILocationBar",
-              "WebUIReloadButton",
-              "WebUISplitTabsButton",
-              "WebUIToolbarFrameEvictionOptOut",
-              "WebiumMetricsMapping"
-            ],
-            "disableFeature": [
-              "DeferBackgroundTabLoadsWhileVisiblePageLoads",
-              "GpuPersistentCacheAsyncInitialize",
-              "GtkCacheNavButtonIcons",
-              "GtkPrefetchNavButtonIcons",
-              "InitialWebUIChromeOptimizations",
-              "MacDeferInputContextUntilFirstPaint",
-              "MacPumpTasksBeforeFinishLaunching",
-              "OmniboxAimPopupDeferCreation",
-              "OmniboxWebUIPopupDeferCreation",
-              "OptimizeVariationsIpc",
-              "PrioritizeCompositorTaskRunnerOnStartup",
-              "PrioritizeWebUINavigationURLLoader",
-              "TopChromeWebUIPrerendering",
-              "TopChromeWebUISharedRenderer",
-              "WebUISyncDataPipeWrite",
-              "WebUIToolbar"
-            ]
-          }
-        },
-        {
-          "name": "Enabled_158_WithLocationBar_20261124",
+          "name": "Enabled_158_WithLocationBar_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31212,7 +31900,7 @@
           }
         },
         {
-          "name": "Enabled_158_WithoutLocationBar_20261124",
+          "name": "Enabled_158_WithoutLocationBar_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31301,7 +31989,7 @@
           }
         },
         {
-          "name": "Enabled_159_WithLocationBar_20261124",
+          "name": "Enabled_159_WithLocationBar_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31390,7 +32078,7 @@
           }
         },
         {
-          "name": "Enabled_159_WithoutLocationBar_20261124",
+          "name": "Enabled_159_WithoutLocationBar_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31479,7 +32167,7 @@
           }
         },
         {
-          "name": "Enabled_160_20261124",
+          "name": "Enabled_160_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31588,7 +32276,7 @@
           }
         },
         {
-          "name": "Enabled_160_WithFullToolbar_20261124",
+          "name": "Enabled_160_WithFullToolbar_20261211",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31691,6 +32379,115 @@
               "WebUIToolbar",
               "WebUIToolbarFrameEvictionOptOut",
               "WebiumMetricsMapping"
+            ]
+          }
+        },
+        {
+          "name": "Enabled_161_20261211",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "TopChromeWebUIPrerenderingAtStartup",
+              "value": "false"
+            },
+            {
+              "name": "TopChromeWebUIPrerenderingUnbound",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonBypassLoaderThrottles",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonDeferBrowserViewShow",
+              "value": "false"
+            },
+            {
+              "name": "WebUIReloadButtonKeepVisibleUntilPaint",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUI",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUIPreNavigate",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonProfilePrewarming",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsive",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsiveRenderersTimeout",
+              "value": "5s"
+            },
+            {
+              "name": "config",
+              "value": "CjsKOUV2ZW50TGF0ZW5jeS5HZXN0dXJlU2Nyb2xsVXBkYXRlLlRvdWNoc2NyZWVuLlRvdGFsTGF0ZW5jeQooCiZQYWdlTG9hZC5JbnRlcmFjdGl2ZVRpbWluZy5JbnB1dERlbGF5Mwo4CjZHcmFwaGljcy5TbW9vdGhuZXNzLlBlcmNlbnREcm9wcGVkRnJhbWVzMy5BbGxTZXF1ZW5jZXM="
+            },
+            {
+              "name": "deadline_in_frames",
+              "value": "12000"
+            },
+            {
+              "name": "high_stream_priority",
+              "value": "true"
+            },
+            {
+              "name": "renderer_commit_delay_ms",
+              "value": "100000"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "BypassOutdatedSurfaceActivation",
+              "DeferBackgroundTabLoadsWhileVisiblePageLoads",
+              "GpuPersistentCacheAsyncInitialize",
+              "GtkCacheNavButtonIcons",
+              "GtkPrefetchNavButtonIcons",
+              "InitialWebUI",
+              "InitialWebUIChromeOptimizations",
+              "InitialWebUISurfaceSync",
+              "InitialWebUIWithoutExtensions",
+              "InitialWebUIWithoutSpellCheckForNtp",
+              "InitialWebUIWithoutTranslateForNtp",
+              "LazyKeyedServiceInstantiation",
+              "MacDeferInputContextUntilFirstPaint",
+              "MacPumpTasksBeforeFinishLaunching",
+              "OmniboxAimPopupDeferCreation",
+              "OmniboxWebUIPopupDeferCreation",
+              "OptimizeVariationsIpc",
+              "PerDependencyDeadlines",
+              "PrioritizeCompositorTaskRunnerOnStartup",
+              "PrioritizeResizeTaskRunnerOnStartup",
+              "PrioritizeWebUINavigationURLLoader",
+              "SendGPUChannelEarly",
+              "SkipIPCChannelPausingForNonGuests",
+              "TopChromeWebUIPrerendering",
+              "TopChromeWebUISharedRenderer",
+              "WebUIBackForwardButton",
+              "WebUIBundledCodeCache",
+              "WebUIBypassMojoConnections",
+              "WebUIHomeButton",
+              "WebUIInProcessResourceLoadingV2",
+              "WebUILocationBar",
+              "WebUIReloadButton",
+              "WebUISplitTabsButton",
+              "WebUISyncDataPipeWrite",
+              "WebUIToolbar",
+              "WebUIToolbarFrameEvictionOptOut",
+              "WebiumMetricsMapping"
+            ],
+            "disableFeature": [
+              "DeferHistoryBackendInit",
+              "DeferLayoutDuringBrowserStartup",
+              "DeferSessionStorageScavengingOnStartup",
+              "DeferSpellcheckInitialization"
             ]
           }
         }
@@ -31706,7 +32503,7 @@
           "PLATFORM_MAC",
           "PLATFORM_LINUX"
         ],
-        "endDate": "1801526340"
+        "endDate": "1802735940"
       }
     },
     {
@@ -31714,7 +32511,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Control_chromeos_20261209",
+          "name": "Control_chromeos_20261215",
           "probabilityWeight": 1,
           "featureAssociation": {
             "disableFeature": [
@@ -31761,7 +32558,7 @@
           }
         },
         {
-          "name": "Enabled_160_chromeos_20261209",
+          "name": "Enabled_160_chromeos_20261215",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31794,6 +32591,10 @@
             },
             {
               "name": "high_stream_priority",
+              "value": "true"
+            },
+            {
+              "name": "internal_webui_only",
               "value": "true"
             },
             {
@@ -31848,7 +32649,7 @@
           }
         },
         {
-          "name": "Enabled_160_WithFullToolbar_chromeos_20261209",
+          "name": "Enabled_160_WithFullToolbar_chromeos_20261215",
           "probabilityWeight": 1,
           "param": [
             {
@@ -31881,6 +32682,10 @@
             },
             {
               "name": "high_stream_priority",
+              "value": "true"
+            },
+            {
+              "name": "internal_webui_only",
               "value": "true"
             },
             {
@@ -31934,7 +32739,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.0.8182.0",
+        "minVersion": "160.0.8185.0",
         "channel": [
           "CANARY",
           "DEV"
@@ -31942,7 +32747,7 @@
         "platform": [
           "PLATFORM_CHROMEOS"
         ],
-        "endDate": "1801526340"
+        "endDate": "1802735940"
       }
     },
     {
@@ -32161,6 +32966,294 @@
           "PLATFORM_LINUX"
         ],
         "endDate": "1799280000"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "WebUIReloadButtonStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_160_20261209",
+          "probabilityWeight": 1,
+          "googleWebExperimentId": "101007799",
+          "featureAssociation": {
+            "disableFeature": [
+              "BypassOutdatedSurfaceActivation",
+              "DeferBackgroundTabLoadsWhileVisiblePageLoads",
+              "DeferHistoryBackendInit",
+              "DeferLayoutDuringBrowserStartup",
+              "DeferSessionStorageScavengingOnStartup",
+              "DeferSpellcheckInitialization",
+              "GpuPersistentCacheAsyncInitialize",
+              "GtkCacheNavButtonIcons",
+              "GtkPrefetchNavButtonIcons",
+              "InitialWebUI",
+              "InitialWebUIChromeOptimizations",
+              "InitialWebUISurfaceSync",
+              "InitialWebUIWithoutExtensions",
+              "InitialWebUIWithoutSpellCheckForNtp",
+              "InitialWebUIWithoutTranslateForNtp",
+              "LazyKeyedServiceInstantiation",
+              "MacDeferInputContextUntilFirstPaint",
+              "MacPumpTasksBeforeFinishLaunching",
+              "OmniboxAimPopupDeferCreation",
+              "OmniboxWebUIPopupDeferCreation",
+              "OptimizeVariationsIpc",
+              "PerDependencyDeadlines",
+              "PrioritizeCompositorTaskRunnerOnStartup",
+              "PrioritizeResizeTaskRunnerOnStartup",
+              "PrioritizeWebUINavigationURLLoader",
+              "SendGPUChannelEarly",
+              "SkipIPCChannelPausingForNonGuests",
+              "TopChromeWebUIPrerendering",
+              "TopChromeWebUISharedRenderer",
+              "WebUIBackForwardButton",
+              "WebUIBundledCodeCache",
+              "WebUIBypassMojoConnections",
+              "WebUIHomeButton",
+              "WebUIInProcessResourceLoadingV2",
+              "WebUILocationBar",
+              "WebUIReloadButton",
+              "WebUISplitTabsButton",
+              "WebUISyncDataPipeWrite",
+              "WebUIToolbar",
+              "WebUIToolbarFrameEvictionOptOut",
+              "WebiumMetricsMapping"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "EnabledWithToolbar_160_20261209",
+          "probabilityWeight": 1,
+          "googleWebExperimentId": "101007798",
+          "param": [
+            {
+              "name": "TopChromeWebUIPrerenderingAtStartup",
+              "value": "false"
+            },
+            {
+              "name": "TopChromeWebUIPrerenderingUnbound",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonBypassLoaderThrottles",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonDeferBrowserViewShow",
+              "value": "false"
+            },
+            {
+              "name": "WebUIReloadButtonKeepVisibleUntilPaint",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUI",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUIPreNavigate",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonProfilePrewarming",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsive",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsiveRenderersTimeout",
+              "value": "5s"
+            },
+            {
+              "name": "config",
+              "value": "CjsKOUV2ZW50TGF0ZW5jeS5HZXN0dXJlU2Nyb2xsVXBkYXRlLlRvdWNoc2NyZWVuLlRvdGFsTGF0ZW5jeQooCiZQYWdlTG9hZC5JbnRlcmFjdGl2ZVRpbWluZy5JbnB1dERlbGF5Mwo4CjZHcmFwaGljcy5TbW9vdGhuZXNzLlBlcmNlbnREcm9wcGVkRnJhbWVzMy5BbGxTZXF1ZW5jZXM="
+            },
+            {
+              "name": "deadline_in_frames",
+              "value": "12000"
+            },
+            {
+              "name": "high_stream_priority",
+              "value": "true"
+            },
+            {
+              "name": "renderer_commit_delay_ms",
+              "value": "100000"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "BypassOutdatedSurfaceActivation",
+              "DeferBackgroundTabLoadsWhileVisiblePageLoads",
+              "DeferHistoryBackendInit",
+              "DeferLayoutDuringBrowserStartup",
+              "DeferSessionStorageScavengingOnStartup",
+              "DeferSpellcheckInitialization",
+              "GpuPersistentCacheAsyncInitialize",
+              "GtkCacheNavButtonIcons",
+              "GtkPrefetchNavButtonIcons",
+              "InitialWebUI",
+              "InitialWebUIChromeOptimizations",
+              "InitialWebUISurfaceSync",
+              "InitialWebUIWithoutExtensions",
+              "InitialWebUIWithoutSpellCheckForNtp",
+              "InitialWebUIWithoutTranslateForNtp",
+              "LazyKeyedServiceInstantiation",
+              "MacDeferInputContextUntilFirstPaint",
+              "MacPumpTasksBeforeFinishLaunching",
+              "OmniboxAimPopupDeferCreation",
+              "OmniboxWebUIPopupDeferCreation",
+              "OptimizeVariationsIpc",
+              "PerDependencyDeadlines",
+              "PrioritizeCompositorTaskRunnerOnStartup",
+              "PrioritizeResizeTaskRunnerOnStartup",
+              "PrioritizeWebUINavigationURLLoader",
+              "SendGPUChannelEarly",
+              "SkipIPCChannelPausingForNonGuests",
+              "TopChromeWebUIPrerendering",
+              "TopChromeWebUISharedRenderer",
+              "WebUIBackForwardButton",
+              "WebUIBundledCodeCache",
+              "WebUIBypassMojoConnections",
+              "WebUIHomeButton",
+              "WebUIInProcessResourceLoadingV2",
+              "WebUILocationBar",
+              "WebUIReloadButton",
+              "WebUISplitTabsButton",
+              "WebUISyncDataPipeWrite",
+              "WebUIToolbar",
+              "WebUIToolbarFrameEvictionOptOut",
+              "WebiumMetricsMapping"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "EnabledWithLocationBar_160_20261209",
+          "probabilityWeight": 1,
+          "googleWebExperimentId": "101007800",
+          "param": [
+            {
+              "name": "TopChromeWebUIPrerenderingAtStartup",
+              "value": "false"
+            },
+            {
+              "name": "TopChromeWebUIPrerenderingUnbound",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonBypassLoaderThrottles",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonDeferBrowserViewShow",
+              "value": "false"
+            },
+            {
+              "name": "WebUIReloadButtonKeepVisibleUntilPaint",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUI",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonPrewarmWebUIPreNavigate",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonProfilePrewarming",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsive",
+              "value": "true"
+            },
+            {
+              "name": "WebUIReloadButtonRestartUnresponsiveRenderersTimeout",
+              "value": "5s"
+            },
+            {
+              "name": "config",
+              "value": "CjsKOUV2ZW50TGF0ZW5jeS5HZXN0dXJlU2Nyb2xsVXBkYXRlLlRvdWNoc2NyZWVuLlRvdGFsTGF0ZW5jeQooCiZQYWdlTG9hZC5JbnRlcmFjdGl2ZVRpbWluZy5JbnB1dERlbGF5Mwo4CjZHcmFwaGljcy5TbW9vdGhuZXNzLlBlcmNlbnREcm9wcGVkRnJhbWVzMy5BbGxTZXF1ZW5jZXM="
+            },
+            {
+              "name": "deadline_in_frames",
+              "value": "12000"
+            },
+            {
+              "name": "high_stream_priority",
+              "value": "true"
+            },
+            {
+              "name": "renderer_commit_delay_ms",
+              "value": "100000"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "BypassOutdatedSurfaceActivation",
+              "DeferBackgroundTabLoadsWhileVisiblePageLoads",
+              "DeferHistoryBackendInit",
+              "DeferLayoutDuringBrowserStartup",
+              "DeferSessionStorageScavengingOnStartup",
+              "DeferSpellcheckInitialization",
+              "GpuPersistentCacheAsyncInitialize",
+              "GtkCacheNavButtonIcons",
+              "GtkPrefetchNavButtonIcons",
+              "InitialWebUI",
+              "InitialWebUIChromeOptimizations",
+              "InitialWebUISurfaceSync",
+              "InitialWebUIWithoutExtensions",
+              "InitialWebUIWithoutSpellCheckForNtp",
+              "InitialWebUIWithoutTranslateForNtp",
+              "LazyKeyedServiceInstantiation",
+              "MacDeferInputContextUntilFirstPaint",
+              "MacPumpTasksBeforeFinishLaunching",
+              "OmniboxAimPopupDeferCreation",
+              "OmniboxWebUIPopupDeferCreation",
+              "OptimizeVariationsIpc",
+              "PerDependencyDeadlines",
+              "PrioritizeCompositorTaskRunnerOnStartup",
+              "PrioritizeResizeTaskRunnerOnStartup",
+              "PrioritizeWebUINavigationURLLoader",
+              "SendGPUChannelEarly",
+              "SkipIPCChannelPausingForNonGuests",
+              "TopChromeWebUIPrerendering",
+              "TopChromeWebUISharedRenderer",
+              "WebUIBackForwardButton",
+              "WebUIBundledCodeCache",
+              "WebUIBypassMojoConnections",
+              "WebUIHomeButton",
+              "WebUIInProcessResourceLoadingV2",
+              "WebUILocationBar",
+              "WebUIReloadButton",
+              "WebUISplitTabsButton",
+              "WebUISyncDataPipeWrite",
+              "WebUIToolbarFrameEvictionOptOut",
+              "WebiumMetricsMapping"
+            ],
+            "disableFeature": [
+              "WebUIToolbar"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8182.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_LINUX"
+        ],
+        "endDate": "1802735940"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -32984,6 +34077,338 @@
           "PLATFORM_WINDOWS"
         ],
         "endDate": "1803686340"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicTutorialsStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_20261207",
+          "probabilityWeight": 33,
+          "googleWebTriggerExperimentId": "101006301",
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm1_MarketingLinkOut_20261207",
+          "probabilityWeight": 33,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "1"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101006302",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm2_DiscoveryCard_20261207",
+          "probabilityWeight": 33,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "2"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101006303",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Default_20261207",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicShowNotTellTutorials"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicShowNotTellTutorials"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8157.0",
+        "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1799884740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicTutorialsStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_20261207",
+          "probabilityWeight": 33,
+          "googleWebTriggerExperimentId": "101006301",
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm1_MarketingLinkOut_20261207",
+          "probabilityWeight": 33,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "1"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101006302",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm2_DiscoveryCard_20261207",
+          "probabilityWeight": 33,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "2"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101006303",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Default_20261207",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicShowNotTellTutorials"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicShowNotTellTutorials"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8157.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1799884740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicTutorialsStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_20261214",
+          "probabilityWeight": 1,
+          "googleWebTriggerExperimentId": "101007333",
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm1_MarketingLinkOut_20261214",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "1"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101007334",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm2_DiscoveryCard_20261214",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "2"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101007335",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "ForcedOn_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicShowNotTellTutorials"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicShowNotTellTutorials"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.13",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_LINUX"
+        ],
+        "endDate": "1799884740"
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicTutorialsStudy",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_20261214",
+          "probabilityWeight": 1,
+          "googleWebTriggerExperimentId": "101007333",
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm1_MarketingLinkOut_20261214",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "1"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101007334",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Arm2_DiscoveryCard_20261214",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "tutorials_arm",
+              "value": "2"
+            }
+          ],
+          "googleWebTriggerExperimentId": "101007335",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShowNotTellTutorials"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "ForcedOn_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicShowNotTellTutorials"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicShowNotTellTutorials",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicShowNotTellTutorials"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.13",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_CHROMEOS"
+        ],
+        "formFactor": [
+          null
+        ],
+        "endDate": "1799884740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -34888,42 +36313,6 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "DeferHistoryBackendInit"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "DeferHistoryBackendInit"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "155.0.8059.12",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "DeferHistoryBackendInitStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
           "name": "Enabled_20261006",
           "probabilityWeight": 1,
           "featureAssociation": {
@@ -35463,234 +36852,6 @@
       }
     },
     {
-      "name": "LazyKeyedServiceInstantiationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_NoOptimizationGuide_20261210",
-          "probabilityWeight": 1,
-          "param": [
-            {
-              "name": "LazyKeyedServiceInstantiationOptimizationGuide",
-              "value": "false"
-            },
-            {
-              "name": "LazyKeyedServiceInstantiationSafetyHub",
-              "value": "false"
-            }
-          ],
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261210",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "disableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8067.0",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1799711940"
-      },
-      "randomizationSeed": 384472954
-    },
-    {
-      "name": "LazyKeyedServiceInstantiationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261202",
-          "probabilityWeight": 17,
-          "param": [
-            {
-              "name": "LazyKeyedServiceInstantiationSafetyHub",
-              "value": "false"
-            }
-          ],
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Enabled_NoOptimizationGuide_20261202",
-          "probabilityWeight": 17,
-          "param": [
-            {
-              "name": "LazyKeyedServiceInstantiationOptimizationGuide",
-              "value": "false"
-            },
-            {
-              "name": "LazyKeyedServiceInstantiationSafetyHub",
-              "value": "false"
-            }
-          ],
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261202",
-          "probabilityWeight": 17,
-          "featureAssociation": {
-            "disableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Default_20261202",
-          "probabilityWeight": 1
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8067.0",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "LazyKeyedServiceInstantiationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261112",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261112",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8067.0",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "LazyKeyedServiceInstantiationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_10pct_20261117",
-          "probabilityWeight": 10,
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Control_10pct_20261117",
-          "probabilityWeight": 10,
-          "featureAssociation": {
-            "disableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Default_10pct_20261117",
-          "probabilityWeight": 80
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8067.0",
-        "channel": [
-          "STABLE"
-        ],
-        "platform": [
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "LazyKeyedServiceInstantiationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_10pct_20261117",
-          "probabilityWeight": 10,
-          "featureAssociation": {
-            "enableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Control_10pct_20261117",
-          "probabilityWeight": 10,
-          "featureAssociation": {
-            "disableFeature": [
-              "LazyKeyedServiceInstantiation"
-            ]
-          }
-        },
-        {
-          "name": "Default_10pct_20261117",
-          "probabilityWeight": 70
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8067.0",
-        "channel": [
-          "STABLE"
-        ],
-        "platform": [
-          "PLATFORM_LINUX"
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
       "name": "NtpBundledCodeCacheAndKeepAliveStudy",
       "consistency": "PERMANENT",
       "experiment": [
@@ -35876,146 +37037,6 @@
           "PLATFORM_CHROMEOS"
         ],
         "endDate": "1801439940"
-      }
-    },
-    {
-      "name": "PrioritizeResizeTaskRunnerOnStartupStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "155.0.8059.12",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "PrioritizeResizeTaskRunnerOnStartupStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261113",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "158.*",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID_WEBVIEW"
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "PrioritizeResizeTaskRunnerOnStartupStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261106",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261106",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "155.0.8059.12",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID",
-          null
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
-      "name": "PrioritizeResizeTaskRunnerOnStartupStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261106",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261106",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "PrioritizeResizeTaskRunnerOnStartup"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "158.*",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_ANDROID_WEBVIEW"
-        ],
-        "endDate": "1799711940"
       }
     },
     {
@@ -46475,42 +47496,6 @@
       "activationType": "ACTIVATE_ON_STARTUP"
     },
     {
-      "name": "DeferSpellcheckInitializationStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261106",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "enableFeature": [
-              "DeferSpellcheckInitialization"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261106",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "disableFeature": [
-              "DeferSpellcheckInitialization"
-            ]
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "156.0.8078.18",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_MAC"
-        ],
-        "endDate": "1799711940"
-      }
-    },
-    {
       "name": "MacPumpTasksBeforeFinishLaunchingStudy",
       "consistency": "PERMANENT",
       "experiment": [
@@ -47209,222 +48194,6 @@
         "formFactor": [
           "PHONE"
         ]
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "AIFuseboxIOSPlusButtonDesignIteration",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_FakeboxContextualMenu_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006310",
-          "featureAssociation": {
-            "enableFeature": [
-              "PlusButtonMenuInFakebox"
-            ],
-            "disableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "ComposeboxPlusButtonLargeCarousel",
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates",
-              "PlusButtonMenuVerticalListView"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Enabled_RefreshedContextualMenu_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006311",
-          "featureAssociation": {
-            "enableFeature": [
-              "PlusButtonMenuInFakebox",
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates"
-            ],
-            "disableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "ComposeboxPlusButtonLargeCarousel",
-              "PlusButtonMenuVerticalListView"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Enabled_BottomSheetCarousel_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006312",
-          "featureAssociation": {
-            "enableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "PlusButtonMenuInFakebox",
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates"
-            ],
-            "disableFeature": [
-              "ComposeboxPlusButtonLargeCarousel",
-              "PlusButtonMenuVerticalListView"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Enabled_BottomSheetVerticalList_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006313",
-          "featureAssociation": {
-            "enableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "PlusButtonMenuInFakebox",
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates",
-              "PlusButtonMenuVerticalListView"
-            ],
-            "disableFeature": [
-              "ComposeboxPlusButtonLargeCarousel"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Enabled_BottomSheetLargeCarousel_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006314",
-          "featureAssociation": {
-            "enableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "ComposeboxPlusButtonLargeCarousel",
-              "PlusButtonMenuInFakebox"
-            ],
-            "disableFeature": [
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates",
-              "PlusButtonMenuVerticalListView"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Control_p_v1",
-          "probabilityWeight": 15,
-          "googleWebExperimentId": "101006309",
-          "featureAssociation": {
-            "disableFeature": [
-              "ComposeboxPlusButtonBottomSheet",
-              "ComposeboxPlusButtonLargeCarousel",
-              "PlusButtonMenuInFakebox",
-              "PlusButtonMenuMoreOptionsSubmenu",
-              "PlusButtonMenuStringUpdates",
-              "PlusButtonMenuVerticalListView"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Default",
-          "probabilityWeight": 10
-        },
-        {
-          "name": "ForcedOn_ComposeboxPlusButtonBottomSheet",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "ComposeboxPlusButtonBottomSheet"
-          }
-        },
-        {
-          "name": "ForcedOff_ComposeboxPlusButtonBottomSheet",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "ComposeboxPlusButtonBottomSheet"
-          }
-        },
-        {
-          "name": "ForcedOn_ComposeboxPlusButtonLargeCarousel",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "ComposeboxPlusButtonLargeCarousel"
-          }
-        },
-        {
-          "name": "ForcedOff_ComposeboxPlusButtonLargeCarousel",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "ComposeboxPlusButtonLargeCarousel"
-          }
-        },
-        {
-          "name": "ForcedOn_PlusButtonMenuInFakebox",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "PlusButtonMenuInFakebox"
-          }
-        },
-        {
-          "name": "ForcedOff_PlusButtonMenuInFakebox",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "PlusButtonMenuInFakebox"
-          }
-        },
-        {
-          "name": "ForcedOn_PlusButtonMenuMoreOptionsSubmenu",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "PlusButtonMenuMoreOptionsSubmenu"
-          }
-        },
-        {
-          "name": "ForcedOff_PlusButtonMenuMoreOptionsSubmenu",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "PlusButtonMenuMoreOptionsSubmenu"
-          }
-        },
-        {
-          "name": "ForcedOn_PlusButtonMenuStringUpdates",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "PlusButtonMenuStringUpdates"
-          }
-        },
-        {
-          "name": "ForcedOff_PlusButtonMenuStringUpdates",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "PlusButtonMenuStringUpdates"
-          }
-        },
-        {
-          "name": "ForcedOn_PlusButtonMenuVerticalListView",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "PlusButtonMenuVerticalListView"
-          }
-        },
-        {
-          "name": "ForcedOff_PlusButtonMenuVerticalListView",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "PlusButtonMenuVerticalListView"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "158.0.8127.0",
-        "channel": [
-          "CANARY",
-          "DEV",
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_IOS"
-        ],
-        "formFactor": [
-          "PHONE"
-        ],
-        "endDate": "1801785540"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -51647,7 +52416,7 @@
           "PLATFORM_ANDROID",
           null
         ],
-        "endDate": "1801267140"
+        "endDate": "1802476740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -51698,7 +52467,7 @@
           "PLATFORM_ANDROID",
           null
         ],
-        "endDate": "1801267140"
+        "endDate": "1802476740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -51743,8 +52512,22 @@
           }
         },
         {
-          "name": "Default",
-          "probabilityWeight": 80
+          "name": "Enabled_20261214",
+          "probabilityWeight": 40,
+          "featureAssociation": {
+            "enableFeature": [
+              "EnableAiSubscriptionAvatarRing"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261214",
+          "probabilityWeight": 40,
+          "featureAssociation": {
+            "disableFeature": [
+              "EnableAiSubscriptionAvatarRing"
+            ]
+          }
         },
         {
           "name": "ForcedOn_EnableAiSubscriptionAvatarRing",
@@ -51770,7 +52553,7 @@
           "PLATFORM_ANDROID",
           null
         ],
-        "endDate": "1801267140"
+        "endDate": "1802476740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -56666,7 +57449,7 @@
         "formFactor": [
           "DESKTOP"
         ],
-        "endDate": "1801267140"
+        "endDate": "1802476740"
       }
     },
     {
@@ -56719,7 +57502,63 @@
         "formFactor": [
           "DESKTOP"
         ],
-        "endDate": "1801267140"
+        "endDate": "1802476740"
+      }
+    },
+    {
+      "name": "AndroidBeforeUnloadSupport",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261215",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "AndroidBeforeUnloadSupport"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261215",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "AndroidBeforeUnloadSupport"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98
+        },
+        {
+          "name": "ForcedOn_AndroidBeforeUnloadSupport",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "AndroidBeforeUnloadSupport"
+          }
+        },
+        {
+          "name": "ForcedOff_AndroidBeforeUnloadSupport",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "AndroidBeforeUnloadSupport"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "157.0.8096.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "formFactor": [
+          "DESKTOP"
+        ],
+        "endDate": "1802476740"
       }
     },
     {
@@ -65045,7 +65884,8 @@
           "STABLE"
         ],
         "platform": [
-          "PLATFORM_ANDROID"
+          "PLATFORM_ANDROID",
+          null
         ]
       },
       "activationType": "ACTIVATE_ON_STARTUP"
@@ -67655,6 +68495,42 @@
           "PLATFORM_ANDROID_WEBVIEW"
         ],
         "endDate": "1801871940"
+      }
+    },
+    {
+      "name": "AndroidWebViewEnableErrorCodePropagationForPreconnect",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Control_20261215",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "EnableErrorCodePropagationForPreconnect"
+            ]
+          }
+        },
+        {
+          "name": "Enabled_20261215",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "EnableErrorCodePropagationForPreconnect"
+            ]
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "158.*",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID_WEBVIEW"
+        ],
+        "endDate": "1802476740"
       }
     },
     {
@@ -76577,12 +77453,12 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "3314873"
         },
         {
-          "name": "Disabled",
+          "name": "Disabled_20261215",
           "probabilityWeight": 50,
           "googleWebTriggerExperimentId": "3395059"
         }
@@ -76603,8 +77479,9 @@
           "PLATFORM_IOS",
           "PLATFORM_ANDROID_WEBVIEW"
         ],
-        "endDate": "1797379140"
+        "endDate": "1800057540"
       },
+      "randomizationSeed": 4117775695,
       "activationType": "ACTIVATE_ON_STARTUP"
     },
     {
@@ -124789,6 +125666,82 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
+          "name": "Enabled_RustOnly_20261201",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "policy",
+              "value": "rust-only"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ChildProcessSecurityPolicyRust"
+            ]
+          }
+        },
+        {
+          "name": "Enabled_RustAndCpp_20261201",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "policy",
+              "value": "rust-and-cpp"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "ChildProcessSecurityPolicyRust"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261201",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "ChildProcessSecurityPolicyRust"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 97
+        },
+        {
+          "name": "ForcedOn_ChildProcessSecurityPolicyRust",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "ChildProcessSecurityPolicyRust"
+          }
+        },
+        {
+          "name": "ForcedOff_ChildProcessSecurityPolicyRust",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "ChildProcessSecurityPolicyRust"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "155.0.8041.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1806537540"
+      },
+      "randomizationSeed": 2979699195,
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "ChildProcessSecurityPolicyRust",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
           "name": "Enabled_RustOnly_20260915",
           "probabilityWeight": 25,
           "param": [
@@ -135687,7 +136640,7 @@
       ],
       "filter": {
         "minVersion": "151.*",
-        "maxVersion": "160.*",
+        "maxVersion": "166.*",
         "channel": [
           "CANARY",
           "DEV",
@@ -136593,7 +137546,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261204",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -136603,7 +137556,7 @@
           }
         },
         {
-          "name": "Control_20261204",
+          "name": "Control_20261215",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -136656,14 +137609,14 @@
         }
       ],
       "filter": {
-        "minVersion": "156.0.8078.28",
+        "minVersion": "159.0.8136.1",
         "channel": [
           "BETA"
         ],
         "platform": [
           "PLATFORM_IOS"
         ],
-        "endDate": "1800230340"
+        "endDate": "1802476740"
       }
     },
     {
@@ -136671,7 +137624,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261204",
+          "name": "Enabled_20261215",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -136681,7 +137634,7 @@
           }
         },
         {
-          "name": "Control_20261204",
+          "name": "Control_20261215",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -136734,7 +137687,7 @@
         }
       ],
       "filter": {
-        "minVersion": "156.0.8078.28",
+        "minVersion": "159.0.8136.1",
         "channel": [
           "CANARY",
           "DEV"
@@ -136742,7 +137695,7 @@
         "platform": [
           "PLATFORM_IOS"
         ],
-        "endDate": "1800230340"
+        "endDate": "1802476740"
       }
     },
     {
@@ -136750,8 +137703,8 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261204",
-          "probabilityWeight": 10,
+          "name": "Enabled_20261215",
+          "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
               "ClientSideDetectionEnabledIos",
@@ -136760,8 +137713,8 @@
           }
         },
         {
-          "name": "Control_20261204",
-          "probabilityWeight": 10,
+          "name": "Control_20261215",
+          "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
               "ClientSideDetectionEnabledIos",
@@ -136771,7 +137724,7 @@
         },
         {
           "name": "Default",
-          "probabilityWeight": 80
+          "probabilityWeight": 0
         },
         {
           "name": "_Activation",
@@ -136813,14 +137766,14 @@
         }
       ],
       "filter": {
-        "minVersion": "156.0.8078.28",
+        "minVersion": "159.0.8136.1",
         "channel": [
           "STABLE"
         ],
         "platform": [
           "PLATFORM_IOS"
         ],
-        "endDate": "1800230340"
+        "endDate": "1802476740"
       }
     },
     {
@@ -172277,7 +173230,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261130",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -172286,7 +173239,7 @@
           }
         },
         {
-          "name": "Control_20261130",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -172310,7 +173263,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.0.8187.0",
+        "minVersion": "161.0.8212.0",
         "channel": [
           "BETA"
         ],
@@ -172325,7 +173278,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261130",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -172334,7 +173287,7 @@
           }
         },
         {
-          "name": "Control_20261130",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -172358,7 +173311,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.0.8187.0",
+        "minVersion": "161.0.8212.0",
         "channel": [
           "CANARY",
           "DEV"
@@ -173126,6 +174079,69 @@
         "platform": [
           "PLATFORM_IOS"
         ]
+      }
+    },
+    {
+      "name": "DisableAddAccountWhenRestricted",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "DisableAddAccountWhenRestricted"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "DisableAddAccountWhenRestricted"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "DisableAddAccountWhenRestricted"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_DisableAddAccountWhenRestricted",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "DisableAddAccountWhenRestricted"
+          }
+        },
+        {
+          "name": "ForcedOff_DisableAddAccountWhenRestricted",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "DisableAddAccountWhenRestricted"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "161.0.8219.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1802390340"
       }
     },
     {
@@ -176070,30 +177086,40 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20260923",
+          "name": "Enabled_prestable_20261125",
           "probabilityWeight": 50,
-          "googleWebExperimentId": "101002723",
+          "googleWebExperimentId": "101007349",
+          "param": [
+            {
+              "name": "irpc_timeout_in_seconds",
+              "value": "0"
+            }
+          ],
           "featureAssociation": {
             "enableFeature": [
-              "IOSGCR_enable_upload_actions_irpc"
+              "IOSGCR_enable_upload_actions_irpc",
+              "IOSGCR_irpc_timeout_in_seconds",
+              "IOSGCR_skip_background_task_for_upload_actions_irpc"
             ]
           },
           "googleWebVisibility": "FIRST_PARTY"
         },
         {
-          "name": "Control_20260923",
+          "name": "Control_prestable_20261125",
           "probabilityWeight": 50,
-          "googleWebExperimentId": "101002722",
+          "googleWebExperimentId": "101007348",
           "featureAssociation": {
             "disableFeature": [
-              "IOSGCR_enable_upload_actions_irpc"
+              "IOSGCR_enable_upload_actions_irpc",
+              "IOSGCR_irpc_timeout_in_seconds",
+              "IOSGCR_skip_background_task_for_upload_actions_irpc"
             ]
           },
           "googleWebVisibility": "FIRST_PARTY"
         }
       ],
       "filter": {
-        "minVersion": "150.*",
+        "minVersion": "160.*",
         "channel": [
           "CANARY",
           "DEV",
@@ -197256,6 +198282,72 @@
       "filter": {
         "minVersion": "160.0.8183.0",
         "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1801526340"
+      }
+    },
+    {
+      "name": "FFmpegVideoDecoderH264FeatureMetrics",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "FFmpegVideoDecoderH264FeatureMetrics"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "FFmpegVideoDecoderH264FeatureMetrics"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "FFmpegVideoDecoderH264FeatureMetrics"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_FFmpegVideoDecoderH264FeatureMetrics",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "FFmpegVideoDecoderH264FeatureMetrics"
+          }
+        },
+        {
+          "name": "ForcedOff_FFmpegVideoDecoderH264FeatureMetrics",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "FFmpegVideoDecoderH264FeatureMetrics"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8183.0",
+        "channel": [
           "CANARY",
           "DEV"
         ],
@@ -209790,7 +210882,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_ExternalAllowableByPolicy_AU_NZ",
+          "name": "Enabled_ExternalAllowableByPolicy_AU_NZ_20261214",
           "probabilityWeight": 50,
           "param": [
             {
@@ -209811,7 +210903,7 @@
           }
         },
         {
-          "name": "Control_ExternalAllowableByPolicy_AU_NZ",
+          "name": "Control_ExternalAllowableByPolicy_AU_NZ_20261214",
           "probabilityWeight": 50,
           "param": [
             {
@@ -209877,11 +210969,161 @@
         }
       ],
       "filter": {
-        "minVersion": "159.*",
+        "minVersion": "159.0.8154.13",
         "channel": [
           "CANARY",
           "DEV",
           "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "locale": [
+          "en-US",
+          "en-GB",
+          "fr",
+          "es",
+          "es-419",
+          "hi",
+          "zh-CN",
+          "zh-TW",
+          "ja",
+          "ko",
+          "vi",
+          "th",
+          "id",
+          "pt-BR",
+          "pt-PT",
+          "ru"
+        ],
+        "country": [
+          "au",
+          "nz"
+        ],
+        "endDate": "1803945540"
+      }
+    },
+    {
+      "name": "GlicActorRolloutControl",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_ExternalAllowableByPolicy_AU_NZ_Stable",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": "1,2,3"
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "disabled_by_default"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi",
+              "GlicWebActuationDisclosureCountryVariant"
+            ]
+          }
+        },
+        {
+          "name": "Control_ExternalAllowableByPolicy_AU_NZ_Stable",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": ""
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "forced_disabled"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ],
+            "disableFeature": [
+              "GlicWebActuationDisclosureCountryVariant"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": ""
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "forced_disabled"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ],
+            "disableFeature": [
+              "GlicWebActuationDisclosureCountryVariant"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActorUi"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActorUi"
+          }
+        },
+        {
+          "name": "ForcedOn_GlicWebActuationDisclosureCountryVariant",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicWebActuationDisclosureCountryVariant"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicWebActuationDisclosureCountryVariant",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicWebActuationDisclosureCountryVariant"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.13",
+        "channel": [
+          "STABLE"
         ],
         "platform": [
           "PLATFORM_WINDOWS",
@@ -209993,6 +211235,135 @@
           "CANARY",
           "DEV",
           "BETA"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "locale": [
+          "en-US",
+          "en-GB",
+          "fr",
+          "es",
+          "es-419",
+          "hi",
+          "zh-CN",
+          "zh-TW",
+          "ja",
+          "ko",
+          "vi",
+          "th",
+          "id",
+          "pt-BR",
+          "pt-PT",
+          "ru"
+        ],
+        "country": [
+          "jp",
+          "ca"
+        ],
+        "endDate": "1803945540"
+      }
+    },
+    {
+      "name": "GlicActorRolloutControl",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_ExternalAllowableByPolicy_JP_CA_Stable",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": "1,2,3"
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "disabled_by_default"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ]
+          }
+        },
+        {
+          "name": "Control_ExternalAllowableByPolicy_JP_CA_Stable",
+          "probabilityWeight": 1,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": ""
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "forced_disabled"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": ""
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "forced_disabled"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActorUi"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActorUi"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.*",
+        "channel": [
+          "STABLE"
         ],
         "platform": [
           "PLATFORM_WINDOWS",
@@ -210284,6 +211655,99 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
+          "name": "Enabled_ExternalNoEarlyAccess_AU_NZ_M159PreDisclosure",
+          "probabilityWeight": 100,
+          "param": [
+            {
+              "name": "glic-actor-eligible-tiers",
+              "value": ""
+            },
+            {
+              "name": "glic_actor_enterprise_pref_default",
+              "value": "forced_disabled"
+            }
+          ],
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicActor",
+              "GlicActorUi"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActor",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActor"
+          }
+        },
+        {
+          "name": "ForcedOn_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicActorUi"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicActorUi",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicActorUi"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.*",
+        "maxVersion": "159.0.8154.12",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA",
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_MAC",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "locale": [
+          "en-US",
+          "en-GB",
+          "fr",
+          "es",
+          "es-419",
+          "hi",
+          "zh-CN",
+          "zh-TW",
+          "ja",
+          "ko",
+          "vi",
+          "th",
+          "id",
+          "pt-BR",
+          "pt-PT",
+          "ru"
+        ],
+        "country": [
+          "au",
+          "nz"
+        ],
+        "endDate": "1803945540"
+      }
+    },
+    {
+      "name": "GlicActorRolloutControl",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
           "name": "Enabled_ExternalNoEarlyAccess_IN_PreM151",
           "probabilityWeight": 100,
           "param": [
@@ -210376,7 +211840,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_ExternalNoEarlyAccess_JP_AU_NZ_CA_NonVerifiedLocales_NonStable",
+          "name": "Enabled_ExternalNoEarlyAccess_JP_AU_NZ_CA_NonVerifiedLocales",
           "probabilityWeight": 100,
           "param": [
             {
@@ -210429,7 +211893,8 @@
         "channel": [
           "CANARY",
           "DEV",
-          "BETA"
+          "BETA",
+          "STABLE"
         ],
         "platform": [
           "PLATFORM_WINDOWS",
@@ -210469,7 +211934,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_ExternalNoEarlyAccess_JP_AU_NZ_CA_PreM159_NonStable",
+          "name": "Enabled_ExternalNoEarlyAccess_JP_AU_NZ_CA_PreM159",
           "probabilityWeight": 100,
           "param": [
             {
@@ -210523,7 +211988,8 @@
         "channel": [
           "CANARY",
           "DEV",
-          "BETA"
+          "BETA",
+          "STABLE"
         ],
         "platform": [
           "PLATFORM_WINDOWS",
@@ -210548,79 +212014,6 @@
           "pt-BR",
           "pt-PT",
           "ru"
-        ],
-        "country": [
-          "jp",
-          "au",
-          "nz",
-          "ca"
-        ],
-        "endDate": "1803945540"
-      }
-    },
-    {
-      "name": "GlicActorRolloutControl",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_ExternalNoEarlyAccess_JP_AU_NZ_CA_Stable",
-          "probabilityWeight": 100,
-          "param": [
-            {
-              "name": "glic-actor-eligible-tiers",
-              "value": ""
-            },
-            {
-              "name": "glic_actor_enterprise_pref_default",
-              "value": "forced_disabled"
-            }
-          ],
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicActor",
-              "GlicActorUi"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_GlicActor",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicActor"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicActor",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicActor"
-          }
-        },
-        {
-          "name": "ForcedOn_GlicActorUi",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicActorUi"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicActorUi",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicActorUi"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "136.0.7066.0",
-        "channel": [
-          "STABLE"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
         ],
         "country": [
           "jp",
@@ -232021,7 +233414,7 @@
         "locale": [
           "en-US"
         ],
-        "endDate": "1802131140"
+        "endDate": "1802217540"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -232080,7 +233473,7 @@
         "locale": [
           "en-US"
         ],
-        "endDate": "1802131140"
+        "endDate": "1802217540"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -232089,8 +233482,8 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_Arm3_Launch_20261117_20261119",
-          "probabilityWeight": 1,
+          "name": "Enabled_Arm3_Launch_20261117_20261214",
+          "probabilityWeight": 10,
           "param": [
             {
               "name": "arm",
@@ -232104,8 +233497,8 @@
           }
         },
         {
-          "name": "Control_20261119",
-          "probabilityWeight": 1,
+          "name": "Control_20261214",
+          "probabilityWeight": 10,
           "featureAssociation": {
             "disableFeature": [
               "PdfGlicSummarize"
@@ -232114,7 +233507,7 @@
         },
         {
           "name": "Default",
-          "probabilityWeight": 98
+          "probabilityWeight": 80
         },
         {
           "name": "ForcedOn_PdfGlicSummarize",
@@ -232142,7 +233535,7 @@
         "locale": [
           "en-US"
         ],
-        "endDate": "1802131140"
+        "endDate": "1802217540"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -232518,6 +233911,75 @@
           "PLATFORM_MAC",
           "PLATFORM_WINDOWS"
         ]
+      },
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "GlicShareImage",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261210",
+          "probabilityWeight": 50,
+          "googleWebTriggerExperimentId": "101007932",
+          "featureAssociation": {
+            "enableFeature": [
+              "GlicShareImage"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Control_20261210",
+          "probabilityWeight": 50,
+          "googleWebTriggerExperimentId": "101007931",
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShareImage"
+            ]
+          },
+          "googleWebVisibility": "FIRST_PARTY"
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "GlicShareImage"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_GlicShareImage",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "GlicShareImage"
+          }
+        },
+        {
+          "name": "ForcedOff_GlicShareImage",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "GlicShareImage"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "161.0.8209.0",
+        "channel": [
+          "CANARY"
+        ],
+        "platform": [
+          "PLATFORM_MAC",
+          "PLATFORM_WINDOWS",
+          "PLATFORM_LINUX",
+          "PLATFORM_CHROMEOS"
+        ],
+        "endDate": "1799884740"
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -233048,183 +234510,6 @@
           "PLATFORM_MAC"
         ]
       }
-    },
-    {
-      "name": "GlicTutorialsStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Control_20261207",
-          "probabilityWeight": 33,
-          "googleWebTriggerExperimentId": "101006301",
-          "featureAssociation": {
-            "disableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Arm1_MarketingLinkOut_20261207",
-          "probabilityWeight": 33,
-          "param": [
-            {
-              "name": "tutorials_arm",
-              "value": "1"
-            }
-          ],
-          "googleWebTriggerExperimentId": "101006302",
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Arm2_DiscoveryCard_20261207",
-          "probabilityWeight": 33,
-          "param": [
-            {
-              "name": "tutorials_arm",
-              "value": "2"
-            }
-          ],
-          "googleWebTriggerExperimentId": "101006303",
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Default_20261207",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "disableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_GlicShowNotTellTutorials",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicShowNotTellTutorials"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicShowNotTellTutorials",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicShowNotTellTutorials"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "160.0.8157.0",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1799884740"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "GlicTutorialsStudy",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Control_20261207",
-          "probabilityWeight": 33,
-          "googleWebTriggerExperimentId": "101006301",
-          "featureAssociation": {
-            "disableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Arm1_MarketingLinkOut_20261207",
-          "probabilityWeight": 33,
-          "param": [
-            {
-              "name": "tutorials_arm",
-              "value": "1"
-            }
-          ],
-          "googleWebTriggerExperimentId": "101006302",
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Arm2_DiscoveryCard_20261207",
-          "probabilityWeight": 33,
-          "param": [
-            {
-              "name": "tutorials_arm",
-              "value": "2"
-            }
-          ],
-          "googleWebTriggerExperimentId": "101006303",
-          "featureAssociation": {
-            "enableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          },
-          "googleWebVisibility": "FIRST_PARTY"
-        },
-        {
-          "name": "Default_20261207",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "disableFeature": [
-              "GlicShowNotTellTutorials"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_GlicShowNotTellTutorials",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "GlicShowNotTellTutorials"
-          }
-        },
-        {
-          "name": "ForcedOff_GlicShowNotTellTutorials",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "GlicShowNotTellTutorials"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "160.0.8157.0",
-        "channel": [
-          "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_WINDOWS",
-          "PLATFORM_MAC",
-          "PLATFORM_LINUX",
-          "PLATFORM_CHROMEOS"
-        ],
-        "endDate": "1799884740"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
     },
     {
       "name": "GlicURLConfigEnUSWinMac",
@@ -278564,11 +279849,20 @@
             {
               "name": "DebuggingDocUrl",
               "value": "https://docs.google.com/document/d/1wY5rZKHyqKDAJKMCsXm2JlfF4m-GSEZscmDuR9k-dlI/edit?usp=drivesdk&tab=t.oe5kth95qbw8"
+            },
+            {
+              "name": "EnableFetchTasksCooldown",
+              "value": "true"
+            },
+            {
+              "name": "NtpLaunchpadFeedbackUrl",
+              "value": "https://docs.google.com/forms/d/e/1FAIpQLSdiaMMjFrmc9Q8UHnq2fiSuz0atuuCAYEoTux9WIl_YT3Y8mw/viewform?usp=header"
             }
           ],
           "featureAssociation": {
             "enableFeature": [
-              "Launchpad"
+              "Launchpad",
+              "NtpWidgetPlatform"
             ]
           }
         },
@@ -278585,10 +279879,24 @@
           "featureAssociation": {
             "forcingFeatureOff": "Launchpad"
           }
+        },
+        {
+          "name": "ForcedOn_NtpWidgetPlatform",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "NtpWidgetPlatform"
+          }
+        },
+        {
+          "name": "ForcedOff_NtpWidgetPlatform",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "NtpWidgetPlatform"
+          }
         }
       ],
       "filter": {
-        "minVersion": "161.0.8213.0",
+        "minVersion": "161.0.8215.0",
         "channel": [
           "CANARY",
           "DEV"
@@ -307387,9 +308695,9 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "EnabledPlusOnly_20261208",
+          "name": "EnabledPlusOnly_20261214",
           "probabilityWeight": 33,
-          "googleWebExperimentId": "101007772",
+          "googleWebExperimentId": "101008051",
           "featureAssociation": {
             "enableFeature": [
               "IPH_NtpFuseboxAnimation"
@@ -307398,9 +308706,9 @@
           "googleWebVisibility": "FIRST_PARTY"
         },
         {
-          "name": "EnabledPlusAndHintText_20261208",
+          "name": "EnabledPlusAndHintText_20261214",
           "probabilityWeight": 33,
-          "googleWebExperimentId": "101007773",
+          "googleWebExperimentId": "101008052",
           "param": [
             {
               "name": "x_animate_hint_text",
@@ -307415,9 +308723,9 @@
           "googleWebVisibility": "FIRST_PARTY"
         },
         {
-          "name": "Control_20261208",
+          "name": "Control_20261214",
           "probabilityWeight": 33,
-          "googleWebExperimentId": "101007771",
+          "googleWebExperimentId": "101008050",
           "featureAssociation": {
             "disableFeature": [
               "IPH_NtpFuseboxAnimation"
@@ -307445,7 +308753,7 @@
         }
       ],
       "filter": {
-        "minVersion": "161.0.8210.0",
+        "minVersion": "161.0.8212.0",
         "channel": [
           "CANARY",
           "DEV"
@@ -316075,6 +317383,49 @@
         ]
       },
       "randomizationSeed": 3586519163,
+      "activationType": "ACTIVATE_ON_STARTUP"
+    },
+    {
+      "name": "OmniboxSearchPrefetchOnEnterKeyDown",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "EnabledLaunch",
+          "probabilityWeight": 100,
+          "featureAssociation": {
+            "enableFeature": [
+              "OmniboxSearchPrefetchOnEnterKeyDown"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_OmniboxSearchPrefetchOnEnterKeyDown",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "OmniboxSearchPrefetchOnEnterKeyDown"
+          }
+        },
+        {
+          "name": "ForcedOff_OmniboxSearchPrefetchOnEnterKeyDown",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "OmniboxSearchPrefetchOnEnterKeyDown"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.53",
+        "maxVersion": "161.0.8210.0",
+        "channel": [
+          "CANARY",
+          "DEV",
+          "BETA",
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID"
+        ]
+      },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
     {
@@ -332661,6 +334012,68 @@
       "filter": {
         "minVersion": "160.0.8195.0",
         "channel": [
+          "BETA"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1802735940"
+      }
+    },
+    {
+      "name": "PasswordManagerOnDeviceEncryptionMetricsReporter",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "PasswordManagerOnDeviceEncryptionMetricsReporter"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "PasswordManagerOnDeviceEncryptionMetricsReporter"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "PasswordManagerOnDeviceEncryptionMetricsReporter"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_PasswordManagerOnDeviceEncryptionMetricsReporter",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PasswordManagerOnDeviceEncryptionMetricsReporter"
+          }
+        },
+        {
+          "name": "ForcedOff_PasswordManagerOnDeviceEncryptionMetricsReporter",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PasswordManagerOnDeviceEncryptionMetricsReporter"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "160.0.8195.0",
+        "channel": [
           "CANARY",
           "DEV"
         ],
@@ -340322,7 +341735,7 @@
       ],
       "filter": {
         "minVersion": "151.*",
-        "maxVersion": "160.*",
+        "maxVersion": "166.*",
         "channel": [
           "CANARY",
           "DEV",
@@ -340474,6 +341887,67 @@
           "PLATFORM_WINDOWS"
         ],
         "endDate": "1802044740"
+      }
+    },
+    {
+      "name": "PingSso",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "PingSso"
+            ]
+          }
+        },
+        {
+          "name": "Control",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "PingSso"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 0
+        },
+        {
+          "name": "_Activation",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "disableFeature": [
+              "PingSso"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_PingSso",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "PingSso"
+          }
+        },
+        {
+          "name": "ForcedOff_PingSso",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "PingSso"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "161.0.8219.0",
+        "channel": [
+          "CANARY"
+        ],
+        "platform": [
+          "PLATFORM_MAC"
+        ],
+        "endDate": "1805155140"
       }
     },
     {
@@ -364985,7 +366459,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261130",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -364994,7 +366468,7 @@
           }
         },
         {
-          "name": "Control_20261130",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -365018,7 +366492,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.0.8187.0",
+        "minVersion": "161.0.8212.0",
         "channel": [
           "BETA"
         ],
@@ -365033,7 +366507,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261130",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "enableFeature": [
@@ -365042,7 +366516,7 @@
           }
         },
         {
-          "name": "Control_20261130",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "featureAssociation": {
             "disableFeature": [
@@ -365066,7 +366540,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.0.8187.0",
+        "minVersion": "161.0.8212.0",
         "channel": [
           "CANARY",
           "DEV"
@@ -396101,6 +397575,61 @@
       }
     },
     {
+      "name": "SkipPrepopulatedTemplateURLVisitTimeUpdate",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261215",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "SkipPrepopulatedTemplateURLVisitTimeUpdate"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261215",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "SkipPrepopulatedTemplateURLVisitTimeUpdate"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_SkipPrepopulatedTemplateURLVisitTimeUpdate",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "SkipPrepopulatedTemplateURLVisitTimeUpdate"
+          }
+        },
+        {
+          "name": "ForcedOff_SkipPrepopulatedTemplateURLVisitTimeUpdate",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "SkipPrepopulatedTemplateURLVisitTimeUpdate"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "161.0.8220.0",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_ANDROID",
+          null,
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_IOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC",
+          "PLATFORM_WINDOWS"
+        ],
+        "endDate": "1802563140"
+      }
+    },
+    {
       "name": "SkipMediaCodecReallocation",
       "consistency": "PERMANENT",
       "experiment": [
@@ -398329,7 +399858,7 @@
           "PLATFORM_ANDROID",
           null
         ],
-        "endDate": "1800835140"
+        "endDate": "1802563140"
       }
     },
     {
@@ -398383,7 +399912,64 @@
           "PLATFORM_ANDROID",
           null
         ],
-        "endDate": "1800835140"
+        "endDate": "1802563140"
+      }
+    },
+    {
+      "name": "SpdyHeadersToHttpResponseUseBuilder",
+      "consistency": "SESSION",
+      "experiment": [
+        {
+          "name": "Enabled_20261104",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "SpdyHeadersToHttpResponseUseBuilder"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261104",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "SpdyHeadersToHttpResponseUseBuilder"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98
+        },
+        {
+          "name": "ForcedOn_SpdyHeadersToHttpResponseUseBuilder",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "SpdyHeadersToHttpResponseUseBuilder"
+          }
+        },
+        {
+          "name": "ForcedOff_SpdyHeadersToHttpResponseUseBuilder",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "SpdyHeadersToHttpResponseUseBuilder"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8133.0",
+        "channel": [
+          "STABLE"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC",
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1802563140"
       }
     },
     {
@@ -412494,6 +414080,77 @@
         "channel": [
           "CANARY",
           "DEV"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC"
+        ],
+        "endDate": "1801353540"
+      }
+    },
+    {
+      "name": "TabStripFocus",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261113",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "enableFeature": [
+              "NonGroupFocus",
+              "TabGroupsFocusing"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261113",
+          "probabilityWeight": 1,
+          "featureAssociation": {
+            "disableFeature": [
+              "NonGroupFocus",
+              "TabGroupsFocusing"
+            ]
+          }
+        },
+        {
+          "name": "Default",
+          "probabilityWeight": 98
+        },
+        {
+          "name": "ForcedOn_NonGroupFocus",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "NonGroupFocus"
+          }
+        },
+        {
+          "name": "ForcedOff_NonGroupFocus",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "NonGroupFocus"
+          }
+        },
+        {
+          "name": "ForcedOn_TabGroupsFocusing",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "TabGroupsFocusing"
+          }
+        },
+        {
+          "name": "ForcedOff_TabGroupsFocusing",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "TabGroupsFocusing"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "159.0.8154.8",
+        "channel": [
+          "STABLE"
         ],
         "platform": [
           "PLATFORM_WINDOWS",
@@ -484317,6 +485974,61 @@
       }
     },
     {
+      "name": "UnmapUploadFileBeforeCompletionCallback",
+      "consistency": "PERMANENT",
+      "experiment": [
+        {
+          "name": "Enabled_20261214",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "enableFeature": [
+              "UnmapUploadFileBeforeCompletionCallback"
+            ]
+          }
+        },
+        {
+          "name": "Control_20261214",
+          "probabilityWeight": 50,
+          "featureAssociation": {
+            "disableFeature": [
+              "UnmapUploadFileBeforeCompletionCallback"
+            ]
+          }
+        },
+        {
+          "name": "ForcedOn_UnmapUploadFileBeforeCompletionCallback",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOn": "UnmapUploadFileBeforeCompletionCallback"
+          }
+        },
+        {
+          "name": "ForcedOff_UnmapUploadFileBeforeCompletionCallback",
+          "probabilityWeight": 0,
+          "featureAssociation": {
+            "forcingFeatureOff": "UnmapUploadFileBeforeCompletionCallback"
+          }
+        }
+      ],
+      "filter": {
+        "minVersion": "161.*",
+        "channel": [
+          "CANARY",
+          "DEV"
+        ],
+        "platform": [
+          "PLATFORM_WINDOWS",
+          "PLATFORM_CHROMEOS",
+          "PLATFORM_LINUX",
+          "PLATFORM_MAC",
+          "PLATFORM_IOS",
+          "PLATFORM_ANDROID",
+          null
+        ],
+        "endDate": "1802476740"
+      }
+    },
+    {
       "name": "UnoDesktopM0FollowUpPart2",
       "consistency": "PERMANENT",
       "experiment": [
@@ -487597,19 +489309,10 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261028",
-          "probabilityWeight": 50,
+          "name": "EnabledLaunch",
+          "probabilityWeight": 100,
           "featureAssociation": {
             "enableFeature": [
-              "UseAccountInfoFetcherIos"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261028",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
               "UseAccountInfoFetcherIos"
             ]
           }
@@ -487631,116 +489334,16 @@
       ],
       "filter": {
         "minVersion": "158.0.8118.0",
-        "channel": [
-          "BETA"
-        ],
-        "platform": [
-          "PLATFORM_IOS"
-        ],
-        "endDate": "1799711940"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "UseAccountInfoFetcherIos",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261028",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "enableFeature": [
-              "UseAccountInfoFetcherIos"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261028",
-          "probabilityWeight": 50,
-          "featureAssociation": {
-            "disableFeature": [
-              "UseAccountInfoFetcherIos"
-            ]
-          }
-        },
-        {
-          "name": "ForcedOn_UseAccountInfoFetcherIos",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "UseAccountInfoFetcherIos"
-          }
-        },
-        {
-          "name": "ForcedOff_UseAccountInfoFetcherIos",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "UseAccountInfoFetcherIos"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "158.0.8118.0",
+        "maxVersion": "161.*",
         "channel": [
           "CANARY",
-          "DEV"
-        ],
-        "platform": [
-          "PLATFORM_IOS"
-        ],
-        "endDate": "1799711940"
-      },
-      "activationType": "ACTIVATE_ON_STARTUP"
-    },
-    {
-      "name": "UseAccountInfoFetcherIos",
-      "consistency": "PERMANENT",
-      "experiment": [
-        {
-          "name": "Enabled_20261028",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "enableFeature": [
-              "UseAccountInfoFetcherIos"
-            ]
-          }
-        },
-        {
-          "name": "Control_20261028",
-          "probabilityWeight": 1,
-          "featureAssociation": {
-            "disableFeature": [
-              "UseAccountInfoFetcherIos"
-            ]
-          }
-        },
-        {
-          "name": "Default",
-          "probabilityWeight": 98
-        },
-        {
-          "name": "ForcedOn_UseAccountInfoFetcherIos",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOn": "UseAccountInfoFetcherIos"
-          }
-        },
-        {
-          "name": "ForcedOff_UseAccountInfoFetcherIos",
-          "probabilityWeight": 0,
-          "featureAssociation": {
-            "forcingFeatureOff": "UseAccountInfoFetcherIos"
-          }
-        }
-      ],
-      "filter": {
-        "minVersion": "158.0.8118.0",
-        "channel": [
+          "DEV",
+          "BETA",
           "STABLE"
         ],
         "platform": [
           "PLATFORM_IOS"
-        ],
-        "endDate": "1799711940"
+        ]
       },
       "activationType": "ACTIVATE_ON_STARTUP"
     },
@@ -499609,7 +501212,7 @@
       ],
       "filter": {
         "minVersion": "159.*",
-        "maxVersion": "160.*",
+        "maxVersion": "166.*",
         "channel": [
           "CANARY",
           "DEV",
@@ -500289,7 +501892,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261204",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "googleWebExperimentId": "101007705",
           "featureAssociation": {
@@ -500300,7 +501903,7 @@
           "googleWebVisibility": "FIRST_PARTY"
         },
         {
-          "name": "Control_20261204",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "googleWebExperimentId": "101007704",
           "featureAssociation": {
@@ -500326,7 +501929,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.*",
+        "minVersion": "160.0.8195.19",
         "channel": [
           "BETA"
         ],
@@ -500342,7 +501945,7 @@
       "consistency": "PERMANENT",
       "experiment": [
         {
-          "name": "Enabled_20261204",
+          "name": "Enabled_20261214",
           "probabilityWeight": 50,
           "googleWebExperimentId": "101007705",
           "featureAssociation": {
@@ -500353,7 +501956,7 @@
           "googleWebVisibility": "FIRST_PARTY"
         },
         {
-          "name": "Control_20261204",
+          "name": "Control_20261214",
           "probabilityWeight": 50,
           "googleWebExperimentId": "101007704",
           "featureAssociation": {
@@ -500379,7 +501982,7 @@
         }
       ],
       "filter": {
-        "minVersion": "160.*",
+        "minVersion": "160.0.8195.19",
         "channel": [
           "CANARY",
           "DEV"
@@ -545764,5 +547367,5 @@
       "activationType": "ACTIVATE_ON_STARTUP"
     }
   ],
-  "version": "20261214-170049.352000-production"
+  "version": "20261215-090036.451000-production"
 }
